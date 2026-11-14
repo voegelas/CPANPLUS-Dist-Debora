@@ -9,7 +9,7 @@ The created packages can be installed with CPANPLUS, dpkg or rpm.
     $ cpan2dist --format CPANPLUS::Dist::Debora Some-Module
 
     $ cd ~/rpmbuild/RPMS/noarch
-    $ sudo rpm -i perl-Some-Module-1.0-1.noarch.rpm
+    $ sudo rpm -i --nosignature perl-Some-Module-1.0-1.noarch.rpm
 
     $ cd ~/.cpanplus/5.36.1/build/XXXX
     $ sudo dpkg -i libsome-module-perl_1.0-1cpanplus_all.deb
