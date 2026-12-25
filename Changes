@@ -1,5 +1,9 @@
 Revision history for CPANPLUS-Dist-Debora
 
+0.020  2026-12-25 22:38:00 CET
+
+  - Search for run0
+
 0.019  2026-11-05 22:04:30 CET
 
   - Add --nosignature to rpm command
