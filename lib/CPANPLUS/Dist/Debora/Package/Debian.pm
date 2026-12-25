@@ -1048,7 +1048,8 @@ See L<CPANPLUS::Dist::Debora> for supported files and environment variables.
 Requires the Perl modules L<CPANPLUS> and L<Text::Template> from CPAN.
 
 Requires the operating system packages "perl", "build-essential", "debhelper",
-"fakeroot" and "sudo".  The minimum supported debhelper version is 12.
+"fakeroot" and either "sudo" or "systemd".  The minimum supported debhelper
+version is 12.
 
 =head1 INCOMPATIBILITIES
 

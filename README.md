@@ -26,7 +26,7 @@ On Debian-based systems, the following packages are required:
 * build-essential
 * debhelper
 * fakeroot
-* sudo
+* sudo or systemd with run0
 
 On RPM-based systems, install the following packages:
 
@@ -35,7 +35,7 @@ On RPM-based systems, install the following packages:
 * rpm-build
 * gcc
 * make
-* sudo
+* sudo or systemd with run0
 
 ## INSTALLATION
 

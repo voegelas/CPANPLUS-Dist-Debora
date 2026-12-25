@@ -243,7 +243,7 @@ rpm.
 
 =head2 Usage
 
-Install Perl distributions from an interactive shell.  The sudo command must
+Install Perl distributions from an interactive shell.  Either sudo or run0 must
 be installed and configured.
 
   $ cpanp
@@ -277,6 +277,10 @@ Make CPANPLUS::Dist::Debora your default format by setting the C<dist_type>
 key.
 
   CPAN Terminal> s conf dist_type CPANPLUS::Dist::Debora
+
+Choose run0 if you prefer run0 over sudo.
+
+  CPAN Terminal> s program sudo /usr/bin/run0
 
 Make your changes permanent.
 
@@ -349,9 +353,9 @@ Also attempts to satisfy any prerequisites the module may have.
 
   my $ok = $dist->install(verbose => 0|1);
 
-Installs the created package with sudo and dpkg or rpm.  If the package is
-already installed on the system, the existing package will be replaced by the
-new package.
+Installs the created package with sudo or run0 and dpkg or rpm.  If the package
+is already installed on the system, the existing package will be replaced by
+the new package.
 
 =head1 DIAGNOSTICS
 
@@ -467,11 +471,11 @@ L<Module::Pluggable>, L<Software::License> and L<Text::Template> from CPAN.
 L<IPC::Run> and L<Term::ReadLine::Gnu> are recommended.
 
 On Debian-based systems, install the packages "perl", "build-essential",
-"debhelper", "fakeroot" and "sudo".  The minimum supported debhelper version
-is 12.
+"debhelper", "fakeroot" and either "sudo" or "systemd".  The minimum supported
+debhelper version is 12.
 
 On RPM-based systems, install the packages "perl", "rpm-build", "gcc", "make",
-"sudo" and, if available, "perl-devel" and "perl-generators".
+"sudo" or "systemd" and, if available, "perl-devel" and "perl-generators".
 
 =head1 INCOMPATIBILITIES
 
@@ -497,7 +501,7 @@ perfect.
 
 =head1 SEE ALSO
 
-cpanp(1), cpan2dist(1), sudo(8)
+cpanp(1), cpan2dist(1), run0(1), sudo(8)
 
 =head1 AUTHOR
 

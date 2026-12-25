@@ -478,7 +478,8 @@ sub sudo_cmd {
     my $module   = $self->module;
     my $backend  = $module->parent;
     my $config   = $backend->configure_object;
-    my $sudo_cmd = $config->get_program('sudo') // 'sudo';
+    my $sudo_cmd = $config->get_program('sudo') // can_run('sudo')
+        // can_run('run0') // 'sudo';
 
     return $sudo_cmd;
 }

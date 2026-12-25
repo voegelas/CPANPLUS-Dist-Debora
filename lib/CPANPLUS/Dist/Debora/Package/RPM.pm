@@ -694,7 +694,7 @@ See L<CPANPLUS::Dist::Debora> for supported files and environment variables.
 Requires the Perl modules L<CPANPLUS> and L<Text::Template> from CPAN.
 
 Requires the operating system packages "perl", "rpm-build", "gcc", "make",
-"sudo" and, if available, "perl-generators".
+"sudo" or "systemd" and, if available, "perl-devel" and "perl-generators".
 
 =head1 INCOMPATIBILITIES
 
