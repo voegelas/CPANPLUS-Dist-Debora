@@ -369,7 +369,7 @@ Maintainer: [% $package->packager %]
 Section: perl
 Priority: optional
 Build-Depends: debhelper-compat (= 12)
-Standards-Version: 4.7.2
+Standards-Version: 4.7.4
 Homepage: [% $package->url %]
 
 Package: [% $package->name %]
