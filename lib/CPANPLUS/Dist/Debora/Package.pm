@@ -171,7 +171,8 @@ sub builddir {
 sub outputdir {
     my $self = shift;
 
-    my $outputdir = $self->_read('outputdir', sub { dirname($self->builddir) });
+    my $outputdir
+        = $self->_read('outputdir', sub { dirname($self->builddir) });
 
     return $outputdir;
 }
@@ -343,7 +344,8 @@ sub files {
 sub files_by_type {
     my ($self, $type) = @_;
 
-    my @files = map { $_->{name} } grep { $_->{type} eq $type } @{$self->files};
+    my @files
+        = map { $_->{name} } grep { $_->{type} eq $type } @{$self->files};
 
     return \@files;
 }
@@ -353,7 +355,7 @@ sub mb_opt {
 
     my $installdirs = $self->installdirs;
 
-    return << "END_MB_OPT";
+    return <<"END_MB_OPT";
 --installdirs $installdirs
 END_MB_OPT
 }
@@ -363,7 +365,7 @@ sub mm_opt {
 
     my $installdirs = $self->installdirs;
 
-    return << "END_MM_OPT";
+    return <<"END_MM_OPT";
 INSTALLDIRS=$installdirs
 END_MM_OPT
 }
@@ -416,8 +418,7 @@ sub sanitize_stagingdir {
                 if (   $entry eq 'perllocal.pod'
                     || $entry eq '.packlist'
                     || $entry =~ m{[.]la \z}xms
-                    || ($entry =~ m{[.]bs \z}xms && -z $path))
-                {
+                    || ($entry =~ m{[.]bs \z}xms && -z $path)) {
                     if (!unlink $path) {
                         error("Could not remove '$path': $OS_ERROR");
                         ++$fail_count;
@@ -881,8 +882,7 @@ sub _get_dependencies {
         }
 
         if (!exists $dependency{$module_name}
-            || $dependency{$module_name}->{version} < $version)
-        {
+            || $dependency{$module_name}->{version} < $version) {
             $dependency{$module_name} = {
                 dist_name => $dist_name,
                 version   => $version,

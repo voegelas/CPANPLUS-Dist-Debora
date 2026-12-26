@@ -9,8 +9,11 @@
 -wn      # Weld nested containers
 -isbc    # Don't indent comments without leading space
 -nola    # Don't outdent labels
+-bar     # Opening brace always on the right
 -bom     # Preserve breaks before arrows
+-nbbc    # No blank line before a full-line comment
 -nst     # Write reformatted code to file
 -nse     # Write error messages to file
 -bext=~  # Set backup file extension
+-nwrs=A  # No space after an attribute colon
 -vxl=q   # Do not align qw quotes in 'use'
