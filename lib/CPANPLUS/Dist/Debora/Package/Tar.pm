@@ -298,7 +298,7 @@ Extracts the tar archive.
   my $tar = $package->outputname;
 
 Returns the tar archive's name, e.g.
-F<~/.cpanplus/5.36.1/build/XXXX/perl-Some-Module-1.0-1.tar.gz>.
+F<~/.cpanplus/5.44.0/build/WEw23YvRUY/perl-Some-Module-1.0-1.tar.gz>.
 
 =head1 DIAGNOSTICS
 

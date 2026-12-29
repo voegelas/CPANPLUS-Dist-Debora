@@ -1340,21 +1340,21 @@ Returns the last modification time of the source.
   my $builddir = $package->builddir;
 
 Returns the directory the source archive was extracted to, e.g.
-F<~/.cpanplus/5.36.1/build/XXXX/Some-Module-1.0>.
+F<~/.cpanplus/5.44.0/build/WEw23YvRUY/Some-Module-1.0>.
 
 =head2 outputdir
 
   my $outputdir = $package->outputdir;
 
 Returns the build directory's parent directory, e.g.
-F<~/.cpanplus/5.36.1/build/XXXX>.
+F<~/.cpanplus/5.44.0/build/WEw23YvRUY>.
 
 =head2 stagingdir
 
   my $stagingdir = $package->stagingdir;
 
 Returns the staging directory where CPANPLUS installs the Perl distribution,
-e.g. F<~/.cpanplus/5.36.1/build/XXXX/stagingYYYY>.
+e.g. F<~/.cpanplus/5.44.0/build/WEw23YvRUY/stagingLq0F>.
 
 =head2 shared_objects
 

@@ -232,7 +232,7 @@ version 0.020
   $ cd ~/rpmbuild/RPMS/noarch
   $ sudo rpm -i --nosignature perl-Some-Module-1.0-1.noarch.rpm
 
-  $ cd ~/.cpanplus/5.36.1/build/XXXX
+  $ cd ~/.cpanplus/5.44.0/build/WEw23YvRUY
   $ sudo dpkg -i libsome-module-perl_1.0-1cpanplus_all.deb
 
 =head1 DESCRIPTION
@@ -278,7 +278,7 @@ key.
 
   CPAN Terminal> s conf dist_type CPANPLUS::Dist::Debora
 
-Choose run0 if you prefer run0 over sudo.
+Change the "sudo" program setting if you prefer run0 over sudo.
 
   CPAN Terminal> s program sudo /usr/bin/run0
 
@@ -298,7 +298,7 @@ The settings are stored in F<~/.cpanplus/lib/CPANPLUS/Config/User.pm>.
 
 Append the version to the distribution name.
 
-  cpanp i Some-Module-0.9
+  cpanp i Some-Module-1.0
 
 =head2 How can I install a Perl distribution from the local filesystem?
 
@@ -318,6 +318,14 @@ Use a file URI.
 =head2 How can I force a manual update of the CPAN indices?
 
   cpanp x --update_source
+
+=head2 How to clean the ~/.cpanplus directory
+
+Use systemd-tmpfiles(8) to clean up F<~/.cpanplus>.  Create a file such as
+F<~/.config/user-tmpfiles.d/cpanplus.conf>.
+
+  e %h/.cpanplus/authors - - - 4h
+  e %h/.cpanplus/5.* - - - 4h
 
 =head1 SUBROUTINES/METHODS
 
